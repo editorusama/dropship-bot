@@ -1,26 +1,16 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T11:53:37.025708Z",
-  "total": 68,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:35:59.101088Z",
+  "total": 58,
   "products": [
     {
-      "name": "2 Pack XXL Stainless Steel Cat Litter Box,61L x 40.6W x 30.5H cm",
+      "name": "Frienhund 7L Automatic Cat Feeder with 2K Camera, 5G&2.4G WiFi Supported",
       "source": "Amazon AU",
       "category": "pet",
-      "buy_price": 99.98,
-      "source_url": "https://www.amazon.com.au/dp/B0F8HDY143",
-      "ebay_price": 149.97,
+      "buy_price": 99.99,
+      "source_url": "https://www.amazon.com.au/dp/B0DCNNN5FC",
+      "ebay_price": 149.98,
       "profit": 49.99,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Amazon Basics Non-Stick Cookware Set, Pots, Pans and Utensils - 15-Piece Set",
-      "source": "Amazon AU",
-      "category": "kitchen",
-      "buy_price": 98.94,
-      "source_url": "https://www.amazon.com.au/dp/B07481LPMF",
-      "ebay_price": 148.41,
-      "profit": 49.47,
       "roi_pct": 50.0
     },
     {
@@ -34,43 +24,63 @@
       "roi_pct": 50.0
     },
     {
-      "name": "Number Of Layers",
+      "name": "Cookware set-AliExpress",
       "source": "AliExpress",
       "category": "kitchen",
-      "buy_price": 96.79,
-      "source_url": "https://www.aliexpress.com/item/1005013720922873.html",
-      "ebay_price": 145.19,
-      "profit": 48.4,
+      "buy_price": 97.68,
+      "source_url": "https://www.aliexpress.com/item/1005012847380345.html",
+      "ebay_price": 146.52,
+      "profit": 48.84,
       "roi_pct": 50.0
     },
     {
-      "name": "Turbo Brush",
-      "source": "AliExpress",
-      "category": "home",
-      "buy_price": 96.3,
-      "source_url": "https://www.aliexpress.com/item/1005010180426083.html",
-      "ebay_price": 144.45,
-      "profit": 48.15,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Buy best cat litter box with discount on AliExpress",
-      "source": "AliExpress",
-      "category": "pet",
-      "buy_price": 92.18,
-      "source_url": "https://www.aliexpress.com/item/1005010541702273.html",
-      "ebay_price": 138.27,
-      "profit": 46.09,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Automatic Cat Feeders with App Control, 5L/28 Cups Smart Pet Feeder",
+      "name": "oneisall 5G WiFi Automatic Cat Feeder for 2 Cats, App Control, 20 Cups/5L Global Recycled Standard Global Recycled Stand",
       "source": "Amazon AU",
       "category": "pet",
-      "buy_price": 91.6,
-      "source_url": "https://www.amazon.com.au/dp/B0HLJVKS6V",
-      "ebay_price": 137.4,
-      "profit": 45.8,
+      "buy_price": 94.99,
+      "source_url": "https://www.amazon.com.au/dp/B0C5X4N132",
+      "ebay_price": 142.48,
+      "profit": 47.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "oneisall 5G WiFi Automatic Cat Feeder with Camera,1080P HD Video Global Recycled Standard Global Recycled Standard Globa",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 94.99,
+      "source_url": "https://www.amazon.com.au/dp/B0DSC5NKQJ",
+      "ebay_price": 142.48,
+      "profit": 47.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Frienhund 7L Automatic Cat Feeder for 2 Cats with APP Control, 2.4G/5G WiFi",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 94.99,
+      "source_url": "https://www.amazon.com.au/dp/B0GZN7YQMD",
+      "ebay_price": 142.48,
+      "profit": 47.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Orthopedic Dog Bed with Memory Foam - AliExpress",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 94.8,
+      "source_url": "https://www.aliexpress.com/item/1005013471813850.html",
+      "ebay_price": 142.2,
+      "profit": 47.4,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "laptop stand aluminium - Buy laptop stand aluminium with free shipping on AliExpress",
+      "source": "AliExpress",
+      "category": "employee",
+      "buy_price": 90.69,
+      "source_url": "https://www.aliexpress.com/item/1005013462747577.html",
+      "ebay_price": 136.03,
+      "profit": 45.34,
       "roi_pct": 50.0
     },
     {
@@ -84,26 +94,6 @@
       "roi_pct": 50.0
     },
     {
-      "name": "meross Matter Smart Plug Mini 4 Pack, WiFi Outlet with Energy Monitoring",
-      "source": "Amazon AU",
-      "category": "home",
-      "buy_price": 89.99,
-      "source_url": "https://www.amazon.com.au/dp/B0DPMY2Z51",
-      "ebay_price": 134.98,
-      "profit": 44.99,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Orthopedic Dog Bed with Memory Foam - AliExpress",
-      "source": "AliExpress",
-      "category": "pet",
-      "buy_price": 89.39,
-      "source_url": "https://www.aliexpress.com/item/1005013448177688.html",
-      "ebay_price": 134.09,
-      "profit": 44.7,
-      "roi_pct": 50.0
-    },
-    {
       "name": "Cordless Vacuum Cleaner, 8 in 1 Powerful Suction Lightweight Vacuum Cleaner for Home, LED Display, 3 Suction Modes, 45Mi",
       "source": "Amazon AU",
       "category": "home",
@@ -114,143 +104,83 @@
       "roi_pct": 50.0
     },
     {
-      "name": "Frienhund Automatic Cat Feeder with 2K Camera: 5G WiFi Automatic Dog Feeder with Night Vision,Cat Food Dispenser with 7L",
-      "source": "Amazon AU",
-      "category": "pet",
-      "buy_price": 87.02,
-      "source_url": "https://www.amazon.com.au/dp/B0DCNNN5FC",
-      "ebay_price": 130.53,
-      "profit": 43.51,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Power Source",
-      "source": "AliExpress",
-      "category": "pet",
-      "buy_price": 84.21,
-      "source_url": "https://www.aliexpress.com/item/1005010025037816.html",
-      "ebay_price": 126.31,
-      "profit": 42.1,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Who is the advertiser?",
+      "name": "Delivery \\u0026 service",
       "source": "AliExpress",
       "category": "kitchen",
-      "buy_price": 84.07,
-      "source_url": "https://www.aliexpress.com/item/1005007202115176.html",
-      "ebay_price": 126.1,
-      "profit": 42.03,
+      "buy_price": 85.1,
+      "source_url": "https://www.aliexpress.com/item/1005006159271257.html",
+      "ebay_price": 127.65,
+      "profit": 42.55,
       "roi_pct": 50.0
     },
     {
-      "name": "Battery Type",
-      "source": "AliExpress",
-      "category": "home",
-      "buy_price": 80.2,
-      "source_url": "https://www.aliexpress.com/item/1005010398929428.html",
-      "ebay_price": 120.3,
-      "profit": 40.1,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Quality \\u0026 trust ",
-      "source": "AliExpress",
-      "category": "kitchen",
-      "buy_price": 79.99,
-      "source_url": "https://www.aliexpress.com/item/1005007857240331.html",
-      "ebay_price": 119.98,
-      "profit": 39.99,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "VOLUAS Automatic Cat Feeder for Two Cats with Dual Stainless Bowls, 6L",
+      "name": "oneisall Automatic Cat Feeder with WiFi App Control, 3.5L/12Cups Pet Feeder Global Recycled Standard Global Recycled Sta",
       "source": "Amazon AU",
       "category": "pet",
-      "buy_price": 79.39,
-      "source_url": "https://www.amazon.com.au/s?k=VOLUAS+Automatic+Cat+Feeder+for+Two+Cats+with+Dual+Stainless+Bowls%2C+6L",
-      "ebay_price": 119.09,
-      "profit": 39.7,
+      "buy_price": 84.99,
+      "source_url": "https://www.amazon.com.au/dp/B0C5X1SLR8",
+      "ebay_price": 127.48,
+      "profit": 42.49,
       "roi_pct": 50.0
     },
     {
-      "name": "Top Smart Home Devices for 2024: A Buyer\u2019s Guide and Real-World Reviews",
-      "source": "AliExpress",
-      "category": "home",
-      "buy_price": 79.17,
-      "source_url": "https://www.aliexpress.com/item/1005007161989400.html",
-      "ebay_price": 118.75,
-      "profit": 39.58,
+      "name": "Automatic Cat Feeder with 2K Camera: 5G WiFi Auto Dog Feeder with Slow Feed",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 84.98,
+      "source_url": "https://www.amazon.com.au/dp/B0HMR8CJK5",
+      "ebay_price": 127.47,
+      "profit": 42.49,
       "roi_pct": 50.0
     },
     {
-      "name": "Max Output",
+      "name": "Cat litter box - The best products with free shipping | only on AliExpress",
       "source": "AliExpress",
       "category": "pet",
-      "buy_price": 78.99,
-      "source_url": "https://www.aliexpress.com/item/1005013739519701.html",
-      "ebay_price": 118.48,
-      "profit": 39.49,
+      "buy_price": 79.19,
+      "source_url": "https://www.aliexpress.com/item/1005013738201035.html",
+      "ebay_price": 118.78,
+      "profit": 39.59,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Coffee Maker Electric -AliExpress",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 77.69,
+      "source_url": "https://www.aliexpress.com/item/1005013752751808.html",
+      "ebay_price": 116.53,
+      "profit": 38.84,
       "roi_pct": 50.0
     },
     {
       "name": "About this ad",
       "source": "AliExpress",
-      "category": "employee",
-      "buy_price": 78.75,
-      "source_url": "https://www.aliexpress.com/item/1005010526384511.html",
-      "ebay_price": 118.12,
-      "profit": 39.37,
+      "category": "kitchen",
+      "buy_price": 77.04,
+      "source_url": "https://www.aliexpress.com/item/1005010677601367.html",
+      "ebay_price": 115.56,
+      "profit": 38.52,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Astercook 21 Pcs Pots and Pans Set Non Stick, Ceramic Cookware Set Detachable Handle, RV Kitchen Cooking Set Removable H",
+      "source": "Amazon AU",
+      "category": "kitchen",
+      "buy_price": 76.98,
+      "source_url": "https://www.amazon.com.au/dp/B0F292PFNB",
+      "ebay_price": 115.47,
+      "profit": 38.49,
       "roi_pct": 50.0
     },
     {
       "name": "Battery Included",
       "source": "AliExpress",
       "category": "kitchen",
-      "buy_price": 77.99,
-      "source_url": "https://www.aliexpress.com/item/1005012531444911.html",
-      "ebay_price": 116.98,
-      "profit": 38.99,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Top Kitchen Gadgets for 2024: A Comprehensive Guide to Enhance Your Cooking Experience",
-      "source": "AliExpress",
-      "category": "kitchen",
-      "buy_price": 76.13,
-      "source_url": "https://www.aliexpress.com/item/1005013166156365.html",
-      "ebay_price": 114.19,
-      "profit": 38.06,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Wash Style",
-      "source": "AliExpress",
-      "category": "pet",
-      "buy_price": 75.19,
-      "source_url": "https://www.aliexpress.com/item/1005013772398620.html",
-      "ebay_price": 112.78,
-      "profit": 37.59,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "With Water Dispenser",
-      "source": "AliExpress",
-      "category": "pet",
-      "buy_price": 73.78,
-      "source_url": "https://www.aliexpress.com/item/1005012105243261.html",
-      "ebay_price": 110.67,
-      "profit": 36.89,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Dust Storage Type",
-      "source": "AliExpress",
-      "category": "home",
-      "buy_price": 73.54,
-      "source_url": "https://www.aliexpress.com/item/1005013513455837.html",
-      "ebay_price": 110.31,
-      "profit": 36.77,
+      "buy_price": 75.97,
+      "source_url": "https://www.aliexpress.com/item/1005012588837391.html",
+      "ebay_price": 113.95,
+      "profit": 37.98,
       "roi_pct": 50.0
     },
     {
@@ -264,43 +194,23 @@
       "roi_pct": 50.0
     },
     {
-      "name": "Communication",
+      "name": "Fruit \\u0026 Vegetable Tools Type",
       "source": "AliExpress",
-      "category": "home",
-      "buy_price": 72.19,
-      "source_url": "https://www.aliexpress.com/item/1005009177856692.html",
-      "ebay_price": 108.28,
-      "profit": 36.09,
+      "category": "kitchen",
+      "buy_price": 71.05,
+      "source_url": "https://www.aliexpress.com/item/1005007903460008.html",
+      "ebay_price": 106.57,
+      "profit": 35.52,
       "roi_pct": 50.0
     },
     {
-      "name": "Emitting Color",
+      "name": "Quality \\u0026 trust ",
       "source": "AliExpress",
-      "category": "home",
-      "buy_price": 71.39,
-      "source_url": "https://www.aliexpress.com/item/1005013155947512.html",
-      "ebay_price": 107.09,
-      "profit": 35.7,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Cat litter box - The best products with free shipping | only on AliExpress",
-      "source": "AliExpress",
-      "category": "pet",
-      "buy_price": 70.09,
-      "source_url": "https://www.aliexpress.com/item/1005010350696628.html",
-      "ebay_price": 105.14,
-      "profit": 35.05,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Cat Litter Box - Large Kitty Little Tray with Lid, Upgraded Stainless Steel Fully Enclosure Cats Litter Boxes Pan with C",
-      "source": "Amazon AU",
-      "category": "pet",
-      "buy_price": 69.99,
-      "source_url": "https://www.amazon.com.au/dp/B0GQ5B9R5L",
-      "ebay_price": 104.98,
-      "profit": 34.99,
+      "category": "kitchen",
+      "buy_price": 70.29,
+      "source_url": "https://www.aliexpress.com/item/1005006281770923.html",
+      "ebay_price": 105.44,
+      "profit": 35.15,
       "roi_pct": 50.0
     },
     {
@@ -324,16 +234,6 @@
       "roi_pct": 50.0
     },
     {
-      "name": "meross Mini Smart Plug with Energy Monitor 10A 4 Pack, App & Voice Control",
-      "source": "Amazon AU",
-      "category": "home",
-      "buy_price": 69.99,
-      "source_url": "https://www.amazon.com.au/dp/B0DPMWHJRB",
-      "ebay_price": 104.98,
-      "profit": 34.99,
-      "roi_pct": 50.0
-    },
-    {
       "name": "BFPETHOME Orthopedic Washable XL Dog Bed for Senior Dog Cozy Sleep Global Recycled Standard Global Recycled Standard Glo",
       "source": "Amazon AU",
       "category": "pet",
@@ -341,6 +241,16 @@
       "source_url": "https://www.amazon.com.au/dp/B0F1D234T3",
       "ebay_price": 104.53,
       "profit": 34.84,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Cordless vacuum-AliExpress",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 69.23,
+      "source_url": "https://www.aliexpress.com/item/1005012500063363.html",
+      "ebay_price": 103.84,
+      "profit": 34.61,
       "roi_pct": 50.0
     },
     {
@@ -364,33 +274,33 @@
       "roi_pct": 50.0
     },
     {
-      "name": "Color Temperature",
+      "name": "Craft of Weaving",
       "source": "AliExpress",
-      "category": "home",
-      "buy_price": 66.39,
-      "source_url": "https://www.aliexpress.com/item/1005013423434152.html",
-      "ebay_price": 99.59,
-      "profit": 33.2,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Bialetti New Venus Stovetop Espresso Coffee Maker | 6 Cup (7.9 Oz) Stainless Steel | Suitable for All Hobs Including Ind",
-      "source": "Amazon AU",
-      "category": "kitchen",
-      "buy_price": 66.02,
-      "source_url": "https://www.amazon.com.au/dp/B07ZKZXM4B",
-      "ebay_price": 99.03,
-      "profit": 33.01,
+      "category": "employee",
+      "buy_price": 66.69,
+      "source_url": "https://www.aliexpress.com/item/1005011959516547.html",
+      "ebay_price": 100.03,
+      "profit": 33.34,
       "roi_pct": 50.0
     },
     {
       "name": "Main color",
       "source": "AliExpress",
       "category": "kitchen",
-      "buy_price": 64.99,
-      "source_url": "https://www.aliexpress.com/item/1005009707032195.html",
-      "ebay_price": 97.48,
-      "profit": 32.49,
+      "buy_price": 66.33,
+      "source_url": "https://www.aliexpress.com/item/1005012575194503.html",
+      "ebay_price": 99.5,
+      "profit": 33.17,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Product Feature",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 65.48,
+      "source_url": "https://www.aliexpress.com/item/1005009181307194.html",
+      "ebay_price": 98.22,
+      "profit": 32.74,
       "roi_pct": 50.0
     },
     {
@@ -404,73 +314,53 @@
       "roi_pct": 50.0
     },
     {
-      "name": "Silicone Baking Mats -AliExpress",
+      "name": "Kit Number",
       "source": "AliExpress",
       "category": "kitchen",
-      "buy_price": 64.39,
-      "source_url": "https://www.aliexpress.com/item/1005013491169216.html",
-      "ebay_price": 96.59,
-      "profit": 32.2,
+      "buy_price": 64.34,
+      "source_url": "https://www.aliexpress.com/item/1005008715294293.html",
+      "ebay_price": 96.51,
+      "profit": 32.17,
       "roi_pct": 50.0
     },
     {
-      "name": "Smart home device-AliExpress",
+      "name": "Pattern Type",
       "source": "AliExpress",
-      "category": "home",
-      "buy_price": 63.51,
-      "source_url": "https://www.aliexpress.com/item/1005012518692586.html",
-      "ebay_price": 95.27,
-      "profit": 31.76,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Deals \\u0026 discounts",
-      "source": "AliExpress",
-      "category": "kitchen",
-      "buy_price": 62.39,
-      "source_url": "https://www.aliexpress.com/item/1005007540215064.html",
-      "ebay_price": 93.59,
-      "profit": 31.2,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Best Cordless Vacuums: A Buyer\u2019s Guide and Real-World Testing",
-      "source": "AliExpress",
-      "category": "home",
-      "buy_price": 61.16,
-      "source_url": "https://www.aliexpress.com/item/1005013449180626.html",
-      "ebay_price": 91.74,
-      "profit": 30.58,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "7 Ports Powered USB 3.2/USB C Hub 10Gbps with 4 USB-C 3.2, 3 USB-A 3.2 Ports, 3.3ft Cable and 36W(12V/3A) Power Adapter,",
-      "source": "Amazon AU",
       "category": "employee",
-      "buy_price": 61.06,
-      "source_url": "https://www.amazon.com.au/dp/B0G11F8FHR",
-      "ebay_price": 91.59,
-      "profit": 30.53,
+      "buy_price": 63.69,
+      "source_url": "https://www.aliexpress.com/item/1005013617988623.html",
+      "ebay_price": 95.53,
+      "profit": 31.84,
       "roi_pct": 50.0
     },
     {
-      "name": "Power Type",
+      "name": "Shop the latest laptop stand aluminium deals on AliExpress",
       "source": "AliExpress",
-      "category": "kitchen",
-      "buy_price": 60.57,
-      "source_url": "https://www.aliexpress.com/item/1005013407751992.html",
-      "ebay_price": 90.86,
-      "profit": 30.29,
+      "category": "employee",
+      "buy_price": 63.49,
+      "source_url": "https://www.aliexpress.com/item/1005010687357397.html",
+      "ebay_price": 95.23,
+      "profit": 31.74,
       "roi_pct": 50.0
     },
     {
-      "name": "Shipping from ",
+      "name": "Dust Storage Type",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 63.15,
+      "source_url": "https://www.aliexpress.com/item/1005013449180626.html",
+      "ebay_price": 94.72,
+      "profit": 31.57,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Top Kitchen Gadgets for 2024: A Comprehensive Guide to Enhance Your Cooking Experience",
       "source": "AliExpress",
       "category": "kitchen",
-      "buy_price": 59.99,
-      "source_url": "https://www.aliexpress.com/item/1005007825618450.html",
-      "ebay_price": 89.98,
-      "profit": 29.99,
+      "buy_price": 60.77,
+      "source_url": "https://www.aliexpress.com/item/1005009446580840.html",
+      "ebay_price": 91.16,
+      "profit": 30.39,
       "roi_pct": 50.0
     },
     {
@@ -484,53 +374,53 @@
       "roi_pct": 50.0
     },
     {
-      "name": "TRAVEL EASE Ergonomic Lumbar Support Cushion, Memory Foam Back Support for Car Seat Office Chair Gaming Chair, Backrest ",
-      "source": "Amazon AU",
-      "category": "employee",
-      "buy_price": 59.99,
-      "source_url": "https://www.amazon.com.au/dp/B096RRKV2Y",
-      "ebay_price": 89.98,
-      "profit": 29.99,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Zarler Extra Large Stainless Steel Litter Box with Lid, Metal Litter Boxes for Big Cats with High Sided, Dark Grey (Non-",
-      "source": "Amazon AU",
-      "category": "pet",
-      "buy_price": 59.49,
-      "source_url": "https://www.amazon.com.au/dp/B0F4363FRH",
-      "ebay_price": 89.23,
-      "profit": 29.74,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Kit Number",
+      "name": "Shipping from ",
       "source": "AliExpress",
       "category": "kitchen",
-      "buy_price": 58.67,
-      "source_url": "https://www.aliexpress.com/item/1005012814247611.html",
-      "ebay_price": 88.0,
-      "profit": 29.33,
+      "buy_price": 59.74,
+      "source_url": "https://www.aliexpress.com/item/1005013370843046.html",
+      "ebay_price": 89.61,
+      "profit": 29.87,
       "roi_pct": 50.0
     },
     {
-      "name": "Lifewit Litter Box Cat with Faux Plant & Scoop, Hidden Enclosure Litter Tray with Odor Control & Carbon Filter in Living",
-      "source": "Amazon AU",
-      "category": "pet",
-      "buy_price": 57.79,
-      "source_url": "https://www.amazon.com.au/dp/B0CTG59NG3",
-      "ebay_price": 86.69,
-      "profit": 28.9,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Is Smart Device",
+      "name": "Price description",
       "source": "AliExpress",
-      "category": "pet",
-      "buy_price": 57.77,
-      "source_url": "https://www.aliexpress.com/item/1005009147596826.html",
-      "ebay_price": 86.66,
-      "profit": 28.89,
+      "category": "kitchen",
+      "buy_price": 58.62,
+      "source_url": "https://www.aliexpress.com/item/1005010671151420.html",
+      "ebay_price": 87.93,
+      "profit": 29.31,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Kitchen gadgets-AliExpress",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 56.77,
+      "source_url": "https://www.aliexpress.com/item/1005011849178764.html",
+      "ebay_price": 85.16,
+      "profit": 28.39,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Why am I seeing this ad?",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 56.71,
+      "source_url": "https://www.aliexpress.com/item/1005013382395338.html",
+      "ebay_price": 85.06,
+      "profit": 28.35,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Best Cordless Vacuums: A Buyer\u2019s Guide and Real-World Testing",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 56.27,
+      "source_url": "https://www.aliexpress.com/item/1005007882649074.html",
+      "ebay_price": 84.41,
+      "profit": 28.14,
       "roi_pct": 50.0
     },
     {
@@ -544,6 +434,26 @@
       "roi_pct": 50.0
     },
     {
+      "name": "Automatic Cat Feeders - 4L Pet Food Dispenser,Timed Feeder",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 55.99,
+      "source_url": "https://www.amazon.com.au/dp/B0HPDPZ8YJ",
+      "ebay_price": 83.98,
+      "profit": 27.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Buy best cat litter box with discount on AliExpress",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 55.99,
+      "source_url": "https://www.aliexpress.com/item/1005013764264431.html",
+      "ebay_price": 83.98,
+      "profit": 27.99,
+      "roi_pct": 50.0
+    },
+    {
       "name": "Smart Light Bulbs 6Pack, WiFi Led Light Bulbs Compatible with Alexa Google Home, Color Changing Light, E27 A19 10W 800LM",
       "source": "Amazon AU",
       "category": "home",
@@ -554,33 +464,33 @@
       "roi_pct": 50.0
     },
     {
-      "name": "Why am I seeing this ad?",
+      "name": "Ad targeting information",
       "source": "AliExpress",
       "category": "kitchen",
-      "buy_price": 55.65,
-      "source_url": "https://www.aliexpress.com/item/1005013163500819.html",
-      "ebay_price": 83.47,
-      "profit": 27.82,
+      "buy_price": 55.93,
+      "source_url": "https://www.aliexpress.com/item/1005010024514007.html",
+      "ebay_price": 83.89,
+      "profit": 27.96,
       "roi_pct": 50.0
     },
     {
-      "name": "Delivery \\u0026 service",
-      "source": "AliExpress",
-      "category": "kitchen",
-      "buy_price": 55.58,
-      "source_url": "https://www.aliexpress.com/item/1005013129201099.html",
-      "ebay_price": 83.37,
-      "profit": 27.79,
+      "name": "Gugxiom 4L Automatic Cat Feeder, WiFi Intelligent Automatic Feeder, App Control, Double Power Supply, 1-10 Meals a Day, ",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 54.99,
+      "source_url": "https://www.amazon.com.au/dp/B0FKMDY637",
+      "ebay_price": 82.48,
+      "profit": 27.49,
       "roi_pct": 50.0
     },
     {
-      "name": "Product Feature",
+      "name": "Is Smart Device",
       "source": "AliExpress",
-      "category": "kitchen",
-      "buy_price": 55.19,
-      "source_url": "https://www.aliexpress.com/item/10000016743379.html",
-      "ebay_price": 82.78,
-      "profit": 27.59,
+      "category": "pet",
+      "buy_price": 54.99,
+      "source_url": "https://www.aliexpress.com/item/1005013744801434.html",
+      "ebay_price": 82.48,
+      "profit": 27.49,
       "roi_pct": 50.0
     },
     {
@@ -594,93 +504,83 @@
       "roi_pct": 50.0
     },
     {
-      "name": "Led Bulb Type",
-      "source": "AliExpress",
-      "category": "home",
-      "buy_price": 54.99,
-      "source_url": "https://www.aliexpress.com/item/1005006855647663.html",
-      "ebay_price": 82.48,
-      "profit": 27.49,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Product Type",
-      "source": "AliExpress",
-      "category": "pet",
-      "buy_price": 54.39,
-      "source_url": "https://www.aliexpress.com/item/1005008256840974.html",
-      "ebay_price": 81.59,
-      "profit": 27.2,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Kitchen gadgets-AliExpress",
-      "source": "AliExpress",
-      "category": "kitchen",
-      "buy_price": 53.99,
-      "source_url": "https://www.aliexpress.com/item/1005007507759620.html",
-      "ebay_price": 80.98,
-      "profit": 26.99,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Ad targeting information",
-      "source": "AliExpress",
-      "category": "employee",
-      "buy_price": 53.97,
-      "source_url": "https://www.aliexpress.com/item/1005013473904725.html",
-      "ebay_price": 80.95,
-      "profit": 26.98,
-      "roi_pct": 50.0
-    },
-    {
       "name": "Installation",
       "source": "AliExpress",
       "category": "home",
-      "buy_price": 52.88,
-      "source_url": "https://www.aliexpress.com/item/1005012141722007.html",
-      "ebay_price": 79.32,
-      "profit": 26.44,
+      "buy_price": 54.97,
+      "source_url": "https://www.aliexpress.com/item/1005013120559032.html",
+      "ebay_price": 82.45,
+      "profit": 27.48,
       "roi_pct": 50.0
     },
     {
-      "name": "How to manage your personal data used on ads",
+      "name": "Deals \\u0026 discounts",
       "source": "AliExpress",
-      "category": "employee",
-      "buy_price": 52.19,
-      "source_url": "https://www.aliexpress.com/item/1005010568169635.html",
-      "ebay_price": 78.28,
-      "profit": 26.09,
-      "roi_pct": 50.0
-    },
-    {
-      "name": "Certification",
-      "source": "AliExpress",
-      "category": "home",
-      "buy_price": 51.19,
-      "source_url": "https://www.aliexpress.com/item/1005005579683740.html",
-      "ebay_price": 76.78,
-      "profit": 25.59,
+      "category": "kitchen",
+      "buy_price": 54.39,
+      "source_url": "https://www.aliexpress.com/item/1005007087891234.html",
+      "ebay_price": 81.59,
+      "profit": 27.2,
       "roi_pct": 50.0
     },
     {
       "name": "Ergonomic Chair Cushion for Back Support - AliExpress",
       "source": "AliExpress",
       "category": "employee",
-      "buy_price": 51.08,
-      "source_url": "https://www.aliexpress.com/item/1005012184221991.html",
-      "ebay_price": 76.62,
-      "profit": 25.54,
+      "buy_price": 54.39,
+      "source_url": "https://www.aliexpress.com/item/1005013758982082.html",
+      "ebay_price": 81.59,
+      "profit": 27.2,
       "roi_pct": 50.0
     },
     {
-      "name": "Cordless vacuum-AliExpress",
+      "name": "How to manage your personal data used on ads",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 54.22,
+      "source_url": "https://www.aliexpress.com/item/1005012948405860.html",
+      "ebay_price": 81.33,
+      "profit": 27.11,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Power Type",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 54.13,
+      "source_url": "https://www.aliexpress.com/item/1005013483847807.html",
+      "ebay_price": 81.2,
+      "profit": 27.07,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Turbo Brush",
       "source": "AliExpress",
       "category": "home",
-      "buy_price": 50.58,
-      "source_url": "https://www.aliexpress.com/item/1005005817078050.html",
-      "ebay_price": 75.87,
-      "profit": 25.29,
+      "buy_price": 53.04,
+      "source_url": "https://www.aliexpress.com/item/1005013418983855.html",
+      "ebay_price": 79.56,
+      "profit": 26.52,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Who is the advertiser?",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 53.02,
+      "source_url": "https://www.aliexpress.com/item/1005013713204512.html",
+      "ebay_price": 79.53,
+      "profit": 26.51,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Best Cookware Set Reviews and Buying Guide for 2024",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 52.33,
+      "source_url": "https://www.aliexpress.com/item/1005008657488479.html",
+      "ebay_price": 78.5,
+      "profit": 26.17,
       "roi_pct": 50.0
     }
   ]
