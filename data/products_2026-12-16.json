@@ -1,0 +1,757 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T09:54:16.295840Z",
+  "total": 75,
+  "products": [
+    {
+      "name": "Frienhund 7L Automatic Cat Feeder with 2K Camera, 5G&2.4G WiFi Supported",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 99.99,
+      "source_url": "https://www.amazon.com.au/dp/B0DCNNN5FC",
+      "ebay_price": 149.98,
+      "profit": 49.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "oneisall 5G WiFi Automatic Cat Feeder with Camera,1080P HD Video Global Recycled Standard Global Recycled Standard Globa",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 99.99,
+      "source_url": "https://www.amazon.com.au/dp/B0DSC5NKQJ",
+      "ebay_price": 149.98,
+      "profit": 49.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Top Smart Home Devices for 2024: A Buyer\u2019s Guide and Real-World Reviews",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 98.48,
+      "source_url": "https://www.aliexpress.com/item/1005011811365501.html",
+      "ebay_price": 147.72,
+      "profit": 49.24,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Emitting Color",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 97.69,
+      "source_url": "https://www.aliexpress.com/item/1005012604578550.html",
+      "ebay_price": 146.53,
+      "profit": 48.84,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Best Cookware Set Reviews and Buying Guide for 2024",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 96.21,
+      "source_url": "https://www.aliexpress.com/item/1005013771733336.html",
+      "ebay_price": 144.31,
+      "profit": 48.1,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "oneisall 5G WiFi Automatic Cat Feeder for 2 Cats, App Control, 20 Cups/5L Global Recycled Standard Global Recycled Stand",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 94.99,
+      "source_url": "https://www.amazon.com.au/dp/B0C5X4N132",
+      "ebay_price": 142.48,
+      "profit": 47.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Frienhund 7L Automatic Cat Feeder for 2 Cats with APP Control, 2.4G/5G WiFi",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 94.99,
+      "source_url": "https://www.amazon.com.au/dp/B0GZN7YQMD",
+      "ebay_price": 142.48,
+      "profit": 47.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "DREO Air Purifier for Home, HEPA Sleep Mode, AHAM VERIFIDE Air Purifiers for Bedroom, Pets, Smoke, Dust, Pollen & Odors,",
+      "source": "Amazon AU",
+      "category": "home",
+      "buy_price": 93.01,
+      "source_url": "https://www.amazon.com.au/dp/B0H699TJC3",
+      "ebay_price": 139.52,
+      "profit": 46.51,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "46 kPa 400W Cordless Vacuum Cleaner, 6-in-1 Stick Vac with 2-Speed for Home",
+      "source": "Amazon AU",
+      "category": "home",
+      "buy_price": 92.99,
+      "source_url": "https://www.amazon.com.au/dp/B0H35F7XC7",
+      "ebay_price": 139.48,
+      "profit": 46.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Hamilton Beach 2-Way Programmable Coffee Maker & Single Serve Coffee Maker",
+      "source": "Amazon AU",
+      "category": "kitchen",
+      "buy_price": 92.97,
+      "source_url": "https://www.amazon.com.au/dp/B00EI7DPPI",
+      "ebay_price": 139.45,
+      "profit": 46.48,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Delivery \\u0026 service",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 90.23,
+      "source_url": "https://www.aliexpress.com/item/1005013621521981.html",
+      "ebay_price": 135.34,
+      "profit": 45.11,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Nityers Automatic Cat Feeder, 8L/34 Cups Automatic Dog Feeder Global Recycled Standard Global Recycled Standard Global R",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 89.98,
+      "source_url": "https://www.amazon.com.au/dp/B0D8RYXG5B",
+      "ebay_price": 134.97,
+      "profit": 44.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Deals \\u0026 discounts",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 89.37,
+      "source_url": "https://www.aliexpress.com/item/1005006659836025.html",
+      "ebay_price": 134.06,
+      "profit": 44.69,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Power Type",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 83.88,
+      "source_url": "https://www.aliexpress.com/item/1005013022805735.html",
+      "ebay_price": 125.82,
+      "profit": 41.94,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Kit Number",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 83.01,
+      "source_url": "https://www.aliexpress.com/item/1005008869805748.html",
+      "ebay_price": 124.52,
+      "profit": 41.51,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Product Feature",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 82.14,
+      "source_url": "https://www.aliexpress.com/item/1005008842688773.html",
+      "ebay_price": 123.21,
+      "profit": 41.07,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Max Output",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 81.69,
+      "source_url": "https://www.aliexpress.com/item/1005004854346012.html",
+      "ebay_price": 122.53,
+      "profit": 40.84,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Interface Type",
+      "source": "AliExpress",
+      "category": "employee",
+      "buy_price": 81.6,
+      "source_url": "https://www.aliexpress.com/item/1005005969452931.html",
+      "ebay_price": 122.4,
+      "profit": 40.8,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Number Of Layers",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 80.59,
+      "source_url": "https://www.aliexpress.com/item/1005013700296966.html",
+      "ebay_price": 120.89,
+      "profit": 40.3,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Suzzipaws XL Stainless Steel Sifting Litter Box with Lid for Pine Pellets",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 79.99,
+      "source_url": "https://www.amazon.com.au/dp/B0DJXT9FTT",
+      "ebay_price": 119.98,
+      "profit": 39.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Extra Large Stainless Steel Cat Litter Box with Full Flip Top Lid, High Sided Enclosed Metal Cat Litter Pan, Front Entry",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 78.99,
+      "source_url": "https://www.amazon.com.au/dp/B0GLPQ1H5J",
+      "ebay_price": 118.48,
+      "profit": 39.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Shop the latest laptop stand aluminium deals on AliExpress",
+      "source": "AliExpress",
+      "category": "employee",
+      "buy_price": 78.19,
+      "source_url": "https://www.aliexpress.com/item/1005013696729108.html",
+      "ebay_price": 117.28,
+      "profit": 39.09,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Main color",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 77.59,
+      "source_url": "https://www.aliexpress.com/item/1005012824821277.html",
+      "ebay_price": 116.39,
+      "profit": 38.8,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Keurig K-Mini Mate Ultra Compact Single Serve Coffee Maker, Black",
+      "source": "Amazon AU",
+      "category": "kitchen",
+      "buy_price": 77.53,
+      "source_url": "https://www.amazon.com.au/dp/B0FMTSRKYL",
+      "ebay_price": 116.3,
+      "profit": 38.77,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "oneisall Automatic Cat Feeder with WiFi App Control, 3.5L/12Cups Pet Feeder Global Recycled Standard Global Recycled Sta",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 76.99,
+      "source_url": "https://www.amazon.com.au/dp/B0C5X1SLR8",
+      "ebay_price": 115.48,
+      "profit": 38.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Seat Cushion, Office Chair Cushion, 4 Inch Extra Large Memory Foam Seat Cushion, Sciatica Pillow & Coccyx Cushion for Ta",
+      "source": "Amazon AU",
+      "category": "employee",
+      "buy_price": 74.99,
+      "source_url": "https://www.amazon.com.au/dp/B0GX396JLP",
+      "ebay_price": 112.48,
+      "profit": 37.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Compatible Systems",
+      "source": "AliExpress",
+      "category": "employee",
+      "buy_price": 74.58,
+      "source_url": "https://www.aliexpress.com/item/1005012472121558.html",
+      "ebay_price": 111.87,
+      "profit": 37.29,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Shipping from ",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 74.19,
+      "source_url": "https://www.aliexpress.com/item/1005011601888355.html",
+      "ebay_price": 111.28,
+      "profit": 37.09,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Bag Or Bagless",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 74.05,
+      "source_url": "https://www.aliexpress.com/item/1005012969865534.html",
+      "ebay_price": 111.07,
+      "profit": 37.02,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "meross Smart Light Bulb E27 Apple HomeKit Compatible, Remote Control, 4 Pcs",
+      "source": "Amazon AU",
+      "category": "home",
+      "buy_price": 72.99,
+      "source_url": "https://www.amazon.com.au/dp/B08CMTWB6J",
+      "ebay_price": 109.48,
+      "profit": 36.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Usb c hub-AliExpress",
+      "source": "AliExpress",
+      "category": "employee",
+      "buy_price": 71.89,
+      "source_url": "https://www.aliexpress.com/item/1005008645377426.html",
+      "ebay_price": 107.84,
+      "profit": 35.95,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Why am I seeing this ad?",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 70.19,
+      "source_url": "https://www.aliexpress.com/item/1005010599540207.html",
+      "ebay_price": 105.28,
+      "profit": 35.09,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Cat Litter Box - Large Kitty Little Tray with Lid, Upgraded Stainless Steel Fully Enclosure Cats Litter Boxes Pan with C",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 69.99,
+      "source_url": "https://www.amazon.com.au/dp/B0GQ5B9R5L",
+      "ebay_price": 104.98,
+      "profit": 34.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "FUKUMARU Cute Dog Bed, Thickened Orthopedic Dog Sofa, Waterproof&Washable OEKO-TEX STANDARD 100",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 69.99,
+      "source_url": "https://www.amazon.com.au/dp/B0G2L9Q4RS",
+      "ebay_price": 104.98,
+      "profit": 34.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "BFPETHOME Orthopedic Washable XL Dog Bed for Senior Dog Cozy Sleep Global Recycled Standard Global Recycled Standard Glo",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 69.69,
+      "source_url": "https://www.amazon.com.au/dp/B0F1D234T3",
+      "ebay_price": 104.53,
+      "profit": 34.84,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Kasa Smart Plug Power Strip HS300, Smart Outlet, No Hub Required",
+      "source": "Amazon AU",
+      "category": "home",
+      "buy_price": 66.67,
+      "source_url": "https://www.amazon.com.au/dp/B07G95FFN3",
+      "ebay_price": 100.0,
+      "profit": 33.33,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Power Source",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 66.24,
+      "source_url": "https://www.aliexpress.com/item/1005010643961723.html",
+      "ebay_price": 99.36,
+      "profit": 33.12,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Who is the advertiser?",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 66.19,
+      "source_url": "https://www.aliexpress.com/item/1005010677601367.html",
+      "ebay_price": 99.28,
+      "profit": 33.09,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "OMOTON LA10 360\u00b0 Rotating Laptop Stand Riser Foldable for Desk, Space Grey",
+      "source": "Amazon AU",
+      "category": "employee",
+      "buy_price": 65.99,
+      "source_url": "https://www.amazon.com.au/s?k=OMOTON+LA10+360%C2%B0+Rotating+Laptop+Stand+Riser+Foldable+for+Desk%2C+Space+Grey",
+      "ebay_price": 98.98,
+      "profit": 32.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Best Cordless Vacuums: A Buyer\u2019s Guide and Real-World Testing",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 65.77,
+      "source_url": "https://www.aliexpress.com/item/1005012691091022.html",
+      "ebay_price": 98.66,
+      "profit": 32.89,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Orthopedic Dog Bed 105Lx75W, Egg-Crate Foam XL Dog Sofa for Dogs",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 64.99,
+      "source_url": "https://www.amazon.com.au/dp/B0CCYV64WJ",
+      "ebay_price": 97.48,
+      "profit": 32.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "USB C Hub: A Comprehensive Guide for Choosing the Right One for Your Needs",
+      "source": "AliExpress",
+      "category": "employee",
+      "buy_price": 64.08,
+      "source_url": "https://www.aliexpress.com/item/1005009940365840.html",
+      "ebay_price": 96.12,
+      "profit": 32.04,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Quality \\u0026 trust ",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 63.97,
+      "source_url": "https://www.aliexpress.com/item/1005008657488479.html",
+      "ebay_price": 95.95,
+      "profit": 31.98,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Is Smart Device",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 62.99,
+      "source_url": "https://www.aliexpress.com/item/1005013082447429.html",
+      "ebay_price": 94.48,
+      "profit": 31.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Installation",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 62.82,
+      "source_url": "https://www.aliexpress.com/item/1005013449180626.html",
+      "ebay_price": 94.23,
+      "profit": 31.41,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Battery Included",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 61.62,
+      "source_url": "https://www.aliexpress.com/item/1005008463661707.html",
+      "ebay_price": 92.43,
+      "profit": 30.81,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Luminous Flux",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 60.39,
+      "source_url": "https://www.aliexpress.com/item/1005005579683740.html",
+      "ebay_price": 90.59,
+      "profit": 30.2,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Powools Stainless Steel Cat Litter Box with Lid, 43.3 x 34.3 x 28.0 cm",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 59.99,
+      "source_url": "https://www.amazon.com.au/dp/B0H45W2PR9",
+      "ebay_price": 89.98,
+      "profit": 29.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "FUKUMARU X-Large Dog Bed, Thickened Waterproof Dog Mat with Washable Cover",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 59.99,
+      "source_url": "https://www.amazon.com.au/dp/B0F6YFQSTH",
+      "ebay_price": 89.98,
+      "profit": 29.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "TRAVEL EASE Ergonomic Lumbar Support Cushion, Memory Foam Back Support for Car Seat Office Chair Gaming Chair, Backrest ",
+      "source": "Amazon AU",
+      "category": "employee",
+      "buy_price": 59.99,
+      "source_url": "https://www.amazon.com.au/dp/B096RRKV2Y",
+      "ebay_price": 89.98,
+      "profit": 29.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Zarler Extra Large Stainless Steel Litter Box with Lid, Metal Litter Boxes for Big Cats with High Sided, Dark Grey (Non-",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 59.49,
+      "source_url": "https://www.amazon.com.au/dp/B0F4363FRH",
+      "ebay_price": 89.23,
+      "profit": 29.74,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Ad targeting information",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 58.79,
+      "source_url": "https://www.aliexpress.com/item/1005013683387442.html",
+      "ebay_price": 88.19,
+      "profit": 29.4,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Gugxiom 4L Automatic Cat Feeder, WiFi Intelligent Automatic Feeder, App Control, Double Power Supply, 1-10 Meals a Day, ",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 57.99,
+      "source_url": "https://www.amazon.com.au/dp/B0FKMDY637",
+      "ebay_price": 86.98,
+      "profit": 28.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Lifewit Litter Box Cat with Faux Plant & Scoop, Hidden Enclosure Litter Tray with Odor Control & Carbon Filter in Living",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 57.79,
+      "source_url": "https://www.amazon.com.au/dp/B0CTG59NG3",
+      "ebay_price": 86.69,
+      "profit": 28.9,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "How to manage your personal data used on ads",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 57.59,
+      "source_url": "https://www.aliexpress.com/item/1005013804803683.html",
+      "ebay_price": 86.39,
+      "profit": 28.8,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Product Type",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 57.24,
+      "source_url": "https://www.aliexpress.com/item/1005013246048399.html",
+      "ebay_price": 85.86,
+      "profit": 28.62,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Hamilton Beach FrontFill 12 Cup Programmable Drip Coffee Maker",
+      "source": "Amazon AU",
+      "category": "kitchen",
+      "buy_price": 56.98,
+      "source_url": "https://www.amazon.com.au/dp/B07684BPLB",
+      "ebay_price": 85.47,
+      "profit": 28.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Coffee Maker Electric -AliExpress",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 56.24,
+      "source_url": "https://www.aliexpress.com/item/1005011683303558.html",
+      "ebay_price": 84.36,
+      "profit": 28.12,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "With Water Dispenser",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 56.19,
+      "source_url": "https://www.aliexpress.com/item/1005012422619821.html",
+      "ebay_price": 84.28,
+      "profit": 28.09,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "BFPETHOME Orthopedic Washable Large Dog Bed for Senior Dog Comfy Sleep Global Recycled Standard Global Recycled Standard",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 56.09,
+      "source_url": "https://www.amazon.com.au/dp/B09N8W2SC4",
+      "ebay_price": 84.14,
+      "profit": 28.05,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "INVENHO Washable Orthopedic Dog Bed for Medium Large Dogs, Pet Bed",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 55.99,
+      "source_url": "https://www.amazon.com.au/dp/B0HDPBPX5J",
+      "ebay_price": 83.98,
+      "profit": 27.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Smart Light Bulbs 6Pack, WiFi Led Light Bulbs Compatible with Alexa Google Home, Color Changing Light, E27 A19 10W 800LM",
+      "source": "Amazon AU",
+      "category": "home",
+      "buy_price": 55.99,
+      "source_url": "https://www.amazon.com.au/dp/B0CY232FZY",
+      "ebay_price": 83.98,
+      "profit": 27.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Certification",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 55.99,
+      "source_url": "https://www.aliexpress.com/item/1005010568889396.html",
+      "ebay_price": 83.98,
+      "profit": 27.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Led Bulb Type",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 55.99,
+      "source_url": "https://www.aliexpress.com/item/1005012592038978.html",
+      "ebay_price": 83.98,
+      "profit": 27.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Cat litter box - The best products with free shipping | only on AliExpress",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 54.99,
+      "source_url": "https://www.aliexpress.com/item/1005013111700194.html",
+      "ebay_price": 82.48,
+      "profit": 27.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "FUKUMARU Dog Couch Bed, Corduroy Cozy Cat Bed, Waterproof, Washable Cover OEKO-TEX STANDARD 100",
+      "source": "Amazon AU",
+      "category": "pet",
+      "buy_price": 54.99,
+      "source_url": "https://www.amazon.com.au/dp/B0DNJ7L127",
+      "ebay_price": 82.48,
+      "profit": 27.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Cordless Vacuum Cleaner, Powerful Suction Electric Vacuum Cleaner, Handheld Stick Vacuum with LED Touch Screen, Recharge",
+      "source": "Amazon AU",
+      "category": "home",
+      "buy_price": 54.99,
+      "source_url": "https://www.amazon.com.au/dp/B0GFV4NPHR",
+      "ebay_price": 82.48,
+      "profit": 27.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "laptop stand aluminium - Buy laptop stand aluminium with free shipping on AliExpress",
+      "source": "AliExpress",
+      "category": "employee",
+      "buy_price": 54.99,
+      "source_url": "https://www.aliexpress.com/item/1005012445100193.html",
+      "ebay_price": 82.48,
+      "profit": 27.49,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "BLACK+DECKER 12-Cup Drip Coffee Maker with Vortex Brewing",
+      "source": "Amazon AU",
+      "category": "kitchen",
+      "buy_price": 54.26,
+      "source_url": "https://www.amazon.com.au/dp/B01GJOMWVA",
+      "ebay_price": 81.39,
+      "profit": 27.13,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Buy best cat litter box with discount on AliExpress",
+      "source": "AliExpress",
+      "category": "pet",
+      "buy_price": 53.69,
+      "source_url": "https://www.aliexpress.com/item/1005013643523433.html",
+      "ebay_price": 80.53,
+      "profit": 26.84,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "About this ad",
+      "source": "AliExpress",
+      "category": "kitchen",
+      "buy_price": 52.79,
+      "source_url": "https://www.aliexpress.com/item/1005013696988758.html",
+      "ebay_price": 79.19,
+      "profit": 26.4,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Dust Storage Type",
+      "source": "AliExpress",
+      "category": "home",
+      "buy_price": 52.78,
+      "source_url": "https://www.aliexpress.com/item/1005013418983855.html",
+      "ebay_price": 79.17,
+      "profit": 26.39,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "ProtoArc Seat Cushion, Office Chair Cushion for Sciatica, Black ClimatePartner Verified",
+      "source": "Amazon AU",
+      "category": "employee",
+      "buy_price": 51.99,
+      "source_url": "https://www.amazon.com.au/dp/B0D2Y1FMT6",
+      "ebay_price": 77.98,
+      "profit": 25.99,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Linkind Matter Smart Plug, Work with Apple Home, Alexa, Siri, Google Home",
+      "source": "Amazon AU",
+      "category": "home",
+      "buy_price": 51.16,
+      "source_url": "https://www.amazon.com.au/dp/B0C36WXGP1",
+      "ebay_price": 76.74,
+      "profit": 25.58,
+      "roi_pct": 50.0
+    },
+    {
+      "name": "Govee Smart Light Bulbs, A19 Color Changing Light Bulb, 800 LM, E26 Base",
+      "source": "Amazon AU",
+      "category": "home",
+      "buy_price": 51.16,
+      "source_url": "https://www.amazon.com.au/dp/B09B7NQT2K",
+      "ebay_price": 76.74,
+      "profit": 25.58,
+      "roi_pct": 50.0
+    }
+  ]
+}
